@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build RouteMate",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-Command",
+        "New-Item -ItemType Directory -Force -Path out | Out-Null; javac -encoding UTF-8 --class-path 'lib\\sqlite-jdbc-3.45.3.0.jar;lib\\slf4j-api-1.7.36.jar' -d out src\\com\\routemate\\Main.java src\\com\\routemate\\model\\*.java src\\com\\routemate\\exception\\*.java src\\com\\routemate\\util\\*.java src\\com\\routemate\\dao\\*.java src\\com\\routemate\\service\\*.java src\\com\\routemate\\ui\\*.java"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$javac"
+    }
+  ]
+}

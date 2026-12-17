@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run RouteMate",
+      "request": "launch",
+      "mainClass": "com.routemate.Main",
+      "projectName": "RouteMate",
+      "preLaunchTask": "Build RouteMate",
+      "vmArgs": "-Dfile.encoding=UTF-8",
+      "classPaths": [
+        "${workspaceFolder}/out",
+        "${workspaceFolder}/lib/sqlite-jdbc-3.45.3.0.jar",
+        "${workspaceFolder}/lib/slf4j-api-1.7.36.jar"
+      ]
+    }
+  ]
+}
